@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.bluepostr/bluepostr",
+  "title": "BluePostr",
+  "description": "Social media scheduler: write, schedule, edit, retry posts, add media, read analytics, answer inbox.",
+  "websiteUrl": "https://bluepostr.com",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://bluepostr.com/mcp"
+    }
+  ]
+}
