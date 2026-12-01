@@ -2,6 +2,8 @@
 
 # BluePostr MCP server
 
+[![BluePostr MCP connector](https://glama.ai/mcp/connectors/com.bluepostr/bluepostr/badges/score.svg)](https://glama.ai/mcp/connectors/com.bluepostr/bluepostr)
+
 Let Claude, ChatGPT or any MCP client write, schedule and post to 9 social networks for you, through [BluePostr](https://bluepostr.com).
 
 BluePostr is a social media scheduler for small businesses. Its remote MCP server lets your AI assistant post to Facebook, Instagram, LinkedIn, TikTok, YouTube, X, Threads, Pinterest and Bluesky, check results and answer comments.
