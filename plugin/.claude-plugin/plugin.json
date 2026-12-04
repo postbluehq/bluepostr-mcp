@@ -1,0 +1,13 @@
+{
+  "name": "bluepostr",
+  "version": "1.0.0",
+  "description": "Write, schedule and post to Facebook, Instagram, LinkedIn, TikTok, YouTube, X, Threads, Pinterest and Bluesky through BluePostr.",
+  "author": {
+    "name": "BluePostr",
+    "email": "support@bluepostr.com",
+    "url": "https://bluepostr.com"
+  },
+  "homepage": "https://bluepostr.com",
+  "repository": "https://github.com/postbluehq/bluepostr-mcp",
+  "keywords": ["social media", "scheduler", "mcp", "instagram", "linkedin", "tiktok", "bluesky"]
+}

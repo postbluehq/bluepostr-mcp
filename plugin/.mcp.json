@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bluepostr": {
+      "type": "http",
+      "url": "https://bluepostr.com/mcp"
+    }
+  }
+}

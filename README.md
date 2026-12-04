@@ -36,6 +36,12 @@ claude mcp add --transport http bluepostr https://bluepostr.com/mcp
 ```
 Then run `/mcp` to sign in.
 
+Or install the BluePostr plugin, which adds the server and a posting skill:
+```bash
+/plugin marketplace add postbluehq/bluepostr-mcp
+/plugin install bluepostr@bluepostr
+```
+
 **Clients without OAuth (scripts, other assistants)**
 Create a key in BluePostr under **Connect AI / MCP** and send it as `Authorization: Bearer <key>` to `https://bluepostr.com/mcp`.
 

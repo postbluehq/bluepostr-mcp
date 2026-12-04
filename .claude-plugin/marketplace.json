@@ -1,0 +1,20 @@
+{
+  "name": "bluepostr",
+  "owner": {
+    "name": "BluePostr",
+    "email": "support@bluepostr.com"
+  },
+  "metadata": {
+    "description": "BluePostr for Claude Code: write, schedule and post to 9 social networks."
+  },
+  "plugins": [
+    {
+      "name": "bluepostr",
+      "source": "./plugin",
+      "description": "Write, schedule and post to Facebook, Instagram, LinkedIn, TikTok, YouTube, X, Threads, Pinterest and Bluesky through BluePostr.",
+      "version": "1.0.0",
+      "homepage": "https://bluepostr.com",
+      "category": "productivity"
+    }
+  ]
+}
